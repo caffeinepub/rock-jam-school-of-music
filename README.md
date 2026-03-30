@@ -1,2 +1,7 @@
-# rock-jam-school-of-music
-Exported from Caffeine project: Rock Jam School of Music
+## 
+
+This source code has been exported from [Caffeine](https://caffeine.ai/)
+
+### Coming Soon
+
+We are working on tools to help you build locally and deploy your apps back to caffeine.
